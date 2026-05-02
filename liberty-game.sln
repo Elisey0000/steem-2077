@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "LIBERTY-GAME", "LIBERTY-GAME", "{2CDFF129-A730-DB30-2AD3-25C0D0D3B74E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "STEAM-2077.0.0", "LIBERTY-GAME\STEAM-2077.0.0\STEAM-2077.0.0.csproj", "{1AB84EE2-48FA-E709-6702-E7CE71E94432}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1AB84EE2-48FA-E709-6702-E7CE71E94432}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AB84EE2-48FA-E709-6702-E7CE71E94432}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AB84EE2-48FA-E709-6702-E7CE71E94432}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AB84EE2-48FA-E709-6702-E7CE71E94432}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1AB84EE2-48FA-E709-6702-E7CE71E94432} = {2CDFF129-A730-DB30-2AD3-25C0D0D3B74E}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E863B3D-5517-4D3A-8058-3CC29DF79253}
+	EndGlobalSection
+EndGlobal

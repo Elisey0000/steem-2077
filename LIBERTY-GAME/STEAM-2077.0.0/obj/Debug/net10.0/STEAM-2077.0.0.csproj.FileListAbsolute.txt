@@ -1,0 +1,14 @@
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\bin\Debug\net10.0\STEAM-2077.0.0.exe
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\bin\Debug\net10.0\STEAM-2077.0.0.deps.json
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\bin\Debug\net10.0\STEAM-2077.0.0.runtimeconfig.json
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\bin\Debug\net10.0\STEAM-2077.0.0.dll
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\bin\Debug\net10.0\STEAM-2077.0.0.pdb
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.AssemblyInfoInputs.cache
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.AssemblyInfo.cs
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.csproj.CoreCompileInputs.cache
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.dll
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\refint\STEAM-2077.0.0.dll
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.pdb
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\STEAM-2077.0.0.genruntimeconfig.cache
+C:\Users\Домашний\Desktop\C#\liberty-game\LIBERTY-GAME\STEAM-2077.0.0\obj\Debug\net10.0\ref\STEAM-2077.0.0.dll
